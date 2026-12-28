@@ -1,0 +1,20 @@
+# Build output
+/bin/
+*.exe
+*.test
+*.out
+
+# Local environment / secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.log
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
